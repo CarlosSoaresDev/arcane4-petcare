@@ -1,0 +1,12 @@
+django
+agno
+google-genai==2.5.0
+docling
+langchain
+langchain-google-genai
+python-decouple
+lancedb
+sqlalchemy
+tzlocal
+httpx
+pydantic
